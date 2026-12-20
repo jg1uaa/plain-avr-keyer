@@ -151,7 +151,7 @@ static void gpio_output(bool state)
 	else OUT_PORT &= ~(1 << OUT_0);
 }
 
-static void output(unsigned char status, unsigned short count)
+static void output(player_status status, unsigned short count)
 {
 	PlayerStatus = status;
 	PlayerCount = count;
